@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import React, { useState } from 'react';
 import Header from './Header';
 import Footer from './Footer';
-import HomeTab from './HomeTab';
+import { getMathAdvice, generateQuiz, speakText, searchLatestExams } from './geminiService';
 import LearnTab from './LearnTab';
 import ChatTab from './ChatTab';
 import ProfileTab from './ProfileTab';
