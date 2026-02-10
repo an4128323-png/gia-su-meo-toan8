@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import Header from './components/Header';
-import Footer from './components/Footer';
-import HomeTab from './components/HomeTab';
-import LearnTab from './components/LearnTab';
-import ChatTab from './components/ChatTab';
-import ProfileTab from './components/ProfileTab';
-
+import React, { useState } from 'react';
+import Header from './Header';
+import Footer from './Footer';
+import HomeTab from './HomeTab';
+import LearnTab from './LearnTab';
+import ChatTab from './ChatTab';
+import ProfileTab from './ProfileTab';
 function App() {
   const [activeTab, setActiveTab] = useState<string>('home');
   const [userLevel, setUserLevel] = useState<number>(1); // Example state for user level
